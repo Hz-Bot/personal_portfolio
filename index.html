@@ -1,209 +1,441 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Héctor M. Rivera Miranda — Finance & Economics student at the University of Puerto Rico, Río Piedras. Financial analysis, markets and data.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <title>H's Personal Portfolio</title>
+    <title>Héctor M. Rivera Miranda | Finance &amp; Economics</title>
 </head>
 
 <body>
-    <!-- Header section (Name) -->
-    <header class="header">
-        <h1>Hector's Personal Portfolio</h1>
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#top" class="brand" aria-label="Back to top">
+                <span class="brand-mark">HR</span>
+                <span class="brand-name">Héctor Rivera</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="resume.pdf" class="btn btn-sm" target="_blank" rel="noopener">Resume</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero" id="top">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="container hero-inner">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="dot"></span> Open to finance internships &amp; analyst roles</p>
+                <h1>Héctor M.<br><em>Rivera Miranda</em></h1>
+                <p class="hero-sub">Finance &amp; Economics student at the University of Puerto Rico, Río Piedras. I work at the intersection of <strong>financial analysis</strong>, <strong>markets</strong> and <strong>data</strong>.</p>
+                <div class="hero-actions">
+                    <a href="resume.pdf" class="btn" target="_blank" rel="noopener">View Resume</a>
+                    <a href="https://www.linkedin.com/in/hector-r005/" class="btn btn-ghost" target="_blank" rel="noopener">LinkedIn ↗</a>
+                </div>
+            </div>
+
+            <aside class="quote-card" aria-label="Key facts">
+                <div class="quote-head">
+                    <span class="ticker">HRM <span class="muted">US Equity</span></span>
+                    <span class="live"><span class="dot"></span>PROFILE</span>
+                </div>
+                <dl class="quote-rows">
+                    <div><dt>Major</dt><dd>Finance &amp; Economics</dd></div>
+                    <div><dt>GPA</dt><dd class="up">3.50</dd></div>
+                    <div><dt>Class of</dt><dd>May 2027</dd></div>
+                    <div><dt>Program</dt><dd>BBA · AACSB</dd></div>
+                    <div><dt>Certified</dt><dd>BMC · CFI · WSP</dd></div>
+                    <div><dt>Toolkit</dt><dd>Bloomberg · Excel · R · Python</dd></div>
+                    <div><dt>Languages</dt><dd>ES · EN · IT · JP</dd></div>
+                </dl>
+            </aside>
+        </div>
+
+        <div class="tape" aria-hidden="true">
+            <div class="tape-track">
+                <span>FINANCIAL ANALYSIS <b class="up">▲</b></span>
+                <span>EQUITY RESEARCH · TMT <b class="up">▲</b></span>
+                <span>BLOOMBERG TERMINAL <b class="up">▲</b></span>
+                <span>STATISTICAL ANALYSIS <b class="up">▲</b></span>
+                <span>PORTFOLIO MANAGEMENT <b class="up">▲</b></span>
+                <span>FX MARKETS <b class="up">▲</b></span>
+                <span>ECONOMETRICS <b class="up">▲</b></span>
+                <span>R · PYTHON · EXCEL <b class="up">▲</b></span>
+                <span>FINANCIAL ANALYSIS <b class="up">▲</b></span>
+                <span>EQUITY RESEARCH · TMT <b class="up">▲</b></span>
+                <span>BLOOMBERG TERMINAL <b class="up">▲</b></span>
+                <span>STATISTICAL ANALYSIS <b class="up">▲</b></span>
+                <span>PORTFOLIO MANAGEMENT <b class="up">▲</b></span>
+                <span>FX MARKETS <b class="up">▲</b></span>
+                <span>ECONOMETRICS <b class="up">▲</b></span>
+                <span>R · PYTHON · EXCEL <b class="up">▲</b></span>
+            </div>
+        </div>
     </header>
 
-    <!-- Title section -->
-    <section class="title-section">
-        <div class="title">Finance and Economics Student</div>
-    </section>
+    <main>
+        <!-- About -->
+        <section class="section" id="about">
+            <div class="container split">
+                <div class="section-label">
+                    <span class="num">01</span>
+                    <h2>About</h2>
+                </div>
+                <div class="about-body reveal">
+                    <p class="lead">A driven finance and economics student who analyzes financial markets and adapts quickly to demanding environments.</p>
+                    <p>I'm completing a BBA in Finance and Economics at the University of Puerto Rico, Río Piedras. My work so far spans statistical projects at the Puerto Rico Institute of Statistics, sector analysis for a student investment competition, and certifications in Bloomberg Market Concepts, CFI Financial Analysis Fundamentals and Wall Street Prep Excel.</p>
+                    <p>I'm bilingual (Spanish/English), learning Italian and Japanese, and I build my own tools: a trading journal app and data-analysis projects in R and Python. Outside of finance you'll find me reading, learning something new for fun, playing music or working through a strategy game, because teamwork and strategy don't stop at the console.</p>
+                </div>
+            </div>
+        </section>
 
-    <!-- Contact section -->
-    <section class="contact-section">
-        <div class="contact">
-            <ul>
-                <li>Email: miranda.hectorrv@gmail.com</li>
-                <li>Phone: (939)239-6390</li>
-                <li>LinkedIn: <a href="https://www.linkedin.com/in/hector-r005/">Hector's LinkedIn</a></li>
-            </ul>
+        <!-- Experience -->
+        <section class="section section-alt" id="experience">
+            <div class="container split">
+                <div class="section-label">
+                    <span class="num">02</span>
+                    <h2>Experience</h2>
+                </div>
+                <ol class="timeline">
+                    <li class="reveal">
+                        <div class="t-meta"><span class="date">Jan 2026 — Present</span><span class="badge">Current</span></div>
+                        <h3>Statistics Project Assistant <span class="role-type">Internship</span></h3>
+                        <p class="org">Instituto de Estadísticas de Puerto Rico · San Juan, P.R.</p>
+                        <ul>
+                            <li>Develop and update statistical projects and analyze data to produce accurate, reliable public reports.</li>
+                            <li>Audit content for the Institute's academy program to keep it current.</li>
+                            <li>Tools: R / RStudio, Excel, statistical data analysis and project management.</li>
+                        </ul>
+                    </li>
+                    <li class="reveal">
+                        <div class="t-meta"><span class="date">Aug 2025 — Present</span><span class="badge">Current</span></div>
+                        <h3>Financial Analyst <span class="role-type">Investment Competition</span></h3>
+                        <p class="org">UPR Investment Club</p>
+                        <ul>
+                            <li>Serve as TMT sector analyst, helping build a model portfolio for an investment competition.</li>
+                            <li>Analyze financial statements and key metrics (P/E, sales growth, free cash flow) and report findings to guide the team's investment decisions.</li>
+                        </ul>
+                    </li>
+                    <li class="reveal">
+                        <div class="t-meta"><span class="date">Oct 2024</span></div>
+                        <h3>Invierte Fest Volunteer</h3>
+                        <p class="org">Infusion Investments · San Juan, P.R.</p>
+                        <ul>
+                            <li>Partnered with Infusion Investments staff to deliver a financial-literacy event, running registration and event-day logistics.</li>
+                            <li>Handled a high volume of guest requests in a fast-paced environment while keeping the event on schedule.</li>
+                        </ul>
+                    </li>
+                    <li class="reveal">
+                        <div class="t-meta"><span class="date">Oct 2021 — May 2026</span></div>
+                        <h3>Music Instructor <span class="role-type">Part-time</span></h3>
+                        <p class="org">Piano's School and More · Puerto Rico</p>
+                        <ul>
+                            <li>Mentored 8–10 students daily (ages 3–78) with lesson plans tailored to each student's goals and level, retaining 100% of students.</li>
+                            <li>Prepared every student for recitals and auditions, explaining complex concepts in a clear, accessible way.</li>
+                        </ul>
+                    </li>
+                    <li class="reveal">
+                        <div class="t-meta"><span class="date">Aug 2021 — Dec 2021</span></div>
+                        <h3>Student &amp; Scientist Researcher <span class="role-type">Internship</span></h3>
+                        <p class="org">The Arecibo Observatory · STARS Academy program · Arecibo, P.R.</p>
+                        <ul>
+                            <li>Developed models and simulations to evaluate a new technology for space-debris removal.</li>
+                            <li>Delivered the final presentation on the proposed system's technological and economic results.</li>
+                        </ul>
+                    </li>
+                    <li class="reveal">
+                        <div class="t-meta"><span class="date">Jun 2018 — Jul 2018</span></div>
+                        <h3>Teacher Assistant <span class="role-type">Summer Camp</span></h3>
+                        <p class="org">Museo de Arte de Puerto Rico</p>
+                        <ul>
+                            <li>Community work at the museum's summer camp, supporting teachers and supervising children through art activities.</li>
+                        </ul>
+                    </li>
+                </ol>
+            </div>
+
+            <div class="container split sub-split">
+                <div class="section-label">
+                    <h2 class="h2-sub">Leadership &amp; Activities</h2>
+                </div>
+                <div class="cards-2">
+                    <article class="card reveal">
+                        <div class="t-meta"><span class="date">Aug 2023 — Present</span></div>
+                        <h3>Investment Club</h3>
+                        <p class="org">Member · UPR Río Piedras</p>
+                        <p>Use Excel and Bloomberg Terminal for technical, fundamental and comparative analysis to support the club's portfolio decisions.</p>
+                    </article>
+                    <article class="card reveal">
+                        <div class="t-meta"><span class="date">Aug 2023 — Present</span></div>
+                        <h3>Financial Management Association</h3>
+                        <p class="org">Member · UPR Río Piedras</p>
+                        <p>Attend workshops, speaker events and career panels with industry professionals and alumni, and take part in discussions on market trends.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section class="section" id="education">
+            <div class="container split">
+                <div class="section-label">
+                    <span class="num">03</span>
+                    <h2>Education</h2>
+                </div>
+                <div class="stack">
+                    <article class="edu reveal">
+                        <div class="edu-head">
+                            <div>
+                                <h3>University of Puerto Rico, Río Piedras</h3>
+                                <p class="org">Bachelor of Business Administration · AACSB Accredited</p>
+                            </div>
+                            <span class="date">Aug 2022 — May 2027</span>
+                        </div>
+                        <div class="edu-stats">
+                            <div><span class="k">Major</span><span class="v">Finance</span></div>
+                            <div><span class="k">Second concentration</span><span class="v">Economics</span></div>
+                            <div><span class="k">GPA</span><span class="v mono">3.50</span></div>
+                        </div>
+                        <p class="course"><span class="k">Relevant coursework</span> Corporate Finance · Financial Management · Financial Accounting · Managerial Accounting · Business Law · Statistics · Microeconomics · Macroeconomics · Econometrics · Economic Development</p>
+                    </article>
+                    <article class="edu reveal">
+                        <div class="edu-head">
+                            <div>
+                                <h3>Escuela Bilingüe Padre Rufo</h3>
+                                <p class="org">High School Diploma</p>
+                            </div>
+                            <span class="date">May 2022</span>
+                        </div>
+                        <div class="edu-stats">
+                            <div><span class="k">GPA</span><span class="v mono">3.90</span></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section class="section section-alt" id="certifications">
+            <div class="container split">
+                <div class="section-label">
+                    <span class="num">04</span>
+                    <h2>Certifications &amp; Training</h2>
+                </div>
+                <div class="ledger reveal">
+                    <div class="ledger-row ledger-head">
+                        <span>Date</span><span>Program</span><span>Issuer</span>
+                    </div>
+                    <div class="ledger-row">
+                        <span class="date">Aug 2026</span>
+                        <span><b>Financial Analysis Fundamentals</b><small>Financial statement and ratio analysis in Excel. <a class="verify" href="https://www.coursera.org/account/accomplishments/records/BXIYEWS5XUFU" target="_blank" rel="noopener">Verify ↗</a></small></span>
+                        <span class="issuer">Corporate Finance Institute</span>
+                    </div>
+                    <div class="ledger-row">
+                        <span class="date">Apr 2026</span>
+                        <span><b>Bloomberg Market Concepts</b><small>Economics, currencies, fixed income and equities on the Bloomberg Terminal. <a class="verify" href="https://portal.bloombergforeducation.com/certificates/GEqpAMzqD9cejpPhCR6PeeJd" target="_blank" rel="noopener">Verify ↗</a></small></span>
+                        <span class="issuer">Bloomberg</span>
+                    </div>
+                    <div class="ledger-row">
+                        <span class="date">Feb 2026</span>
+                        <span><b>Bloomberg Finance Fundamentals</b><small>How financial markets work and the players that make them up. <a class="verify" href="https://portal.bloombergforeducation.com/certificates/8pQqWkCBB8DA5TeMDS9mx3bJ" target="_blank" rel="noopener">Verify ↗</a></small></span>
+                        <span class="issuer">Bloomberg</span>
+                    </div>
+                    <div class="ledger-row">
+                        <span class="date">Oct 2025</span>
+                        <span><b>Excel Basics (Mac)</b><small>Essential Excel tools and formulas for financial work. <a class="verify" href="https://certification.wallstreetprep.com/64cafe5b-8988-40b1-9f9e-e5396374fead#acc.WzdipZwS" target="_blank" rel="noopener">Verify ↗</a></small></span>
+                        <span class="issuer">Wall Street Prep</span>
+                    </div>
+                    <div class="ledger-row">
+                        <span class="date">Sep 2025 — Present</span>
+                        <span><b>Japanese Language Program</b><small>Reading, writing and speaking Japanese, plus history and culture.</small></span>
+                        <span class="issuer">In progress</span>
+                    </div>
+                    <div class="ledger-row">
+                        <span class="date">Sep 2025</span>
+                        <span><b>Bloomberg Terminal Workshop</b><small>Navigating the Terminal and pulling complex market data.</small></span>
+                        <span class="issuer">Bloomberg</span>
+                    </div>
+                    <div class="ledger-row">
+                        <span class="date">Aug 2025</span>
+                        <span><b>Forex Trading Program</b><small>FX market structure, trading psychology, strategy and risk management.</small></span>
+                        <span class="issuer">LFC</span>
+                    </div>
+                    <div class="ledger-row">
+                        <span class="date">Apr 2025</span>
+                        <span><b>Forex Trading Program</b><small>FX trading strategies and safe trading practices.</small></span>
+                        <span class="issuer">Neom Traders</span>
+                    </div>
+                    <div class="ledger-row">
+                        <span class="date">Oct 2022</span>
+                        <span><b>Investment Program</b><small>Financial products and markets, financial analysis, investment strategy and portfolio management.</small></span>
+                        <span class="issuer">Infusion Investments</span>
+                    </div>
+                    <div class="ledger-row">
+                        <span class="date">Mar — Apr 2022</span>
+                        <span><b>Sustainable Investment Challenge</b><small>Types of sustainable investments and how to structure them.</small></span>
+                        <span class="issuer">Reply</span>
+                    </div>
+                    <div class="ledger-row">
+                        <span class="date">Jun 2021</span>
+                        <span><b>NANOENVI Summer Camp</b><small>Introduction to nanotechnology, its applications and ethics.</small></span>
+                        <span class="issuer">Env. Nanotech Center</span>
+                    </div>
+                    <div class="ledger-row">
+                        <span class="date">Jun 2021</span>
+                        <span><b>Conversatorio: Divulgación de Investigaciones</b><small>Presenting scientific research to the public.</small></span>
+                        <span class="issuer">EcoExploratorio</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="section" id="skills">
+            <div class="container split">
+                <div class="section-label">
+                    <span class="num">05</span>
+                    <h2>Skills</h2>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-group reveal">
+                        <h3>Finance</h3>
+                        <ul class="chips">
+                            <li>Financial Statement Analysis</li>
+                            <li>Ratio &amp; Valuation Metrics</li>
+                            <li>Equity Research</li>
+                            <li>Portfolio Management</li>
+                            <li>Technical Analysis</li>
+                            <li>FX Trading</li>
+                            <li>Investing</li>
+                        </ul>
+                    </div>
+                    <div class="skill-group reveal">
+                        <h3>Tools &amp; Data</h3>
+                        <ul class="chips">
+                            <li>Bloomberg Terminal</li>
+                            <li>Microsoft Excel</li>
+                            <li>RStudio</li>
+                            <li>PowerPoint</li>
+                            <li>Word</li>
+                            <li>R</li>
+                            <li>Python</li>
+                            <li>HTML / CSS</li>
+                            <li>Statistical Data Analysis</li>
+                            <li>Mathematical Statistics</li>
+                            <li>Large Database Management</li>
+                            <li>U.S. BLS &amp; Census Bureau Data</li>
+                        </ul>
+                    </div>
+                    <div class="skill-group reveal">
+                        <h3>Professional</h3>
+                        <ul class="chips">
+                            <li>Critical Thinking</li>
+                            <li>Project Management</li>
+                            <li>Problem Solving</li>
+                            <li>Attention to Detail</li>
+                            <li>Leadership</li>
+                            <li>Communication</li>
+                            <li>Teamwork</li>
+                            <li>Time Management</li>
+                            <li>Working Under Pressure</li>
+                            <li>Adaptability</li>
+                            <li>Self-Starter</li>
+                        </ul>
+                    </div>
+                    <div class="skill-group reveal">
+                        <h3>Languages &amp; Interests</h3>
+                        <ul class="chips">
+                            <li>Spanish · Native</li>
+                            <li>English · Professional</li>
+                            <li>Italian · Elementary</li>
+                            <li>Japanese · Learning</li>
+                            <li>Programming</li>
+                            <li>Mathematics</li>
+                            <li>Piano · Guitar · Bass · Drums</li>
+                            <li>Reading</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container split sub-split">
+                <div class="section-label">
+                    <h2 class="h2-sub">Projects</h2>
+                </div>
+                <div class="cards-2">
+                    <article class="card reveal">
+                        <p class="tag mono">Next.js · TypeScript · Supabase</p>
+                        <h3>Trading Journal App</h3>
+                        <p>A full-stack journal for logging trades by account, session and setup, with a P&amp;L calendar heatmap and analytics on win rate, sessions, pairs and confluences.</p>
+                    </article>
+                    <article class="card reveal">
+                        <p class="tag mono">R · Data Analysis</p>
+                        <h3>Economic Data Analysis</h3>
+                        <p>R scripts for web scraping and time-series analysis of economic data, applying the econometrics and statistics coursework.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Contact -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-top">
+                <div>
+                    <span class="num">06</span>
+                    <h2>Let's connect.</h2>
+                    <p>Open to internships and entry-level roles in financial analysis, investments and economic research.</p>
+                </div>
+                <ul class="contact-list">
+                    <li><span class="k">Email</span><a href="mailto:miranda.hectorrv@gmail.com">miranda.hectorrv@gmail.com</a></li>
+                    <li><span class="k">Phone</span><a href="tel:+19392396390">(939) 239-6390</a></li>
+                    <li><span class="k">LinkedIn</span><a href="https://www.linkedin.com/in/hector-r005/" target="_blank" rel="noopener">in/hector-r005 ↗</a></li>
+                    <li><span class="k">Resume</span><a href="resume.pdf" target="_blank" rel="noopener">Download PDF ↗</a></li>
+                </ul>
+            </div>
+            <div class="footer-bottom">
+                <span>© <span id="year">2026</span> Héctor M. Rivera Miranda</span>
+                <span class="mono">Toa Baja, Puerto Rico</span>
+            </div>
         </div>
-    </section>
+    </footer>
 
-    <!-- Three columns section (Experience, Skills, Education) -->
-    <section class="triple-column">
+    <script>
+        // Reveal on scroll
+        const io = new IntersectionObserver((entries) => {
+            entries.forEach((e) => {
+                if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+            });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
 
-        <!-- Experience section -->
-        <div class="column">
-            <h2>Experience</h2>
+        // Nav shadow + active link
+        const nav = document.getElementById('nav');
+        const links = [...document.querySelectorAll('.nav-links a')];
+        const sections = links.map((a) => document.querySelector(a.getAttribute('href')));
+        const onScroll = () => {
+            nav.classList.toggle('scrolled', window.scrollY > 10);
+            const y = window.scrollY + 120;
+            let current = -1;
+            sections.forEach((s, i) => { if (s && s.offsetTop <= y) current = i; });
+            links.forEach((a, i) => a.classList.toggle('active', i === current));
+        };
+        window.addEventListener('scroll', onScroll, { passive: true });
+        onScroll();
 
-            <h3>Internship at Instituto de Estadísticas de Puerto Rico</h3>
-            <p>Statistics Projects Assistant</p>
-            <p>January 2026 - Current</p>
-            <p>Develop and update statistical projects. Analyze statistics to generate authentic and reliable reports. Audit content for the academy program to ensure its up to date.</p>
-
-            <h3>Piano's School and More</h3>
-            <p>Music Teacher</p>
-            <p>October 2021 - Current</p>
-            <p>Teach music lessons to students of all ages and levels, from beginners to advanced students. Develop and implement lesson plans tailored to each student's needs and goals. Provide feedback and guidance to students on their progress and performance. Maintain a clean and organized studio environment to create a positive learning experience.</p>
-
-            <h3>Investment Competition</h3>
-            <p>Financial Analyst</p>
-            <p>August 2025 - Current</p>
-            <p>Analyze the financial statements and ratios of the company and make a report about the company's financial performance to the team to take an investment decision.</p>
-
-            <h3>Invierte Fest 2024</h3>
-            <p>Volunteer</p>
-            <p>October 2024</p>
-            <p>Work with a group of volunteers and Infusion Investments at the event to help with the registration process and other tasks.</p>
-
-            <h3>Sustainable Investment Challenge Certificate</h3>
-            <p>Reply</p>
-            <p>Completed: March - April 2022</p>
-            <p>Learned and experimented abou the different types of sustainable investments and how to make them.</p>
-
-            <h3>STARS Academy</h3>
-            <p>Student and Scientific Investigator</p>
-            <p>August 2021 - December 2021</p>
-            <p>Conduct research on a project about developing a new technology to get rid of space debris.</p>
-            <p>Study about the various components of what STEAM represents.</p>
-
-            <h3>Museo de Arte de Puerto Rico</h3>
-            <p>Volunteer Teacher Assistant</p>
-            <p>2018</p>
-            <p>Support teachers and work with a group of volunteers to help children learn about the different art forms and techniques and maintain group control.</p>
-            <p>Maintain a clean and organized museum environment to create a positive learning experience.</p>
-            <p>Supervise and help children finish their assigned tasks.</p>
-        </div>
-
-        <!-- Skills section -->
-        <div class="column">
-            <h2>Skills</h2>
-            <p>Adaptability</p>
-            <p>Problem Solving</p>
-            <p>Leadership</p>
-            <p>Critical Thinking</p>
-            <p>Self Starter</p>
-            <p>Initiative</p>
-            <p>Detail Oriented</p>
-            <p>Organizational Skills</p>
-            <p>Technological Skills</p>
-            <p>Interpersonal Skills</p>
-            <p>Teamwork</p>
-            <p>Communication</p>
-            <p>Creativity</p>
-            <p>Time Management</p>
-            <p>Bilingual</p>
-            <p>Work Under Pressure</p>
-            <p>Creativity</p>
-            <p>Financial Analysis</p>
-            <p>Trading</p>
-            <p>Investing</p>
-            <p>Excel</p>
-            <p>Word</p>
-            <p>PowerPoint</p>
-            <p>Bloomberg Terminal</p>
-            <p>HTML</p>
-            <p>R</p>
-            <p>CSS</p>
-            <p>Piano</p>
-            <p>Drumset</p>
-            <p>Guitar</p>
-            <p>Bass</p>
-            <p>Statistical Analysis</p>
-            <p>Math Oriented</p>
-            <p>Large Database Management</p>
-            <p>U.S Bureau of Labor Statistics</p>
-            <p>U.S Census Bureau</p>
-        </div>
-
-        <!-- Education section -->
-        <div class="column">
-            <h2>Education</h2>
-            <h3>Bachelor in Finance</h3>
-            <p>University of Puerto Rico, Rio Piedras</p>
-            <p>Expected Graduation: May 2027</p>
-            <p>GPA: 3.5</p>
-            <p>Relevant Coursework: Financial Management, Financial Accounting, Managerial Accounting, Business Law, Economics, and Statistics</p>
-
-            <h3>Second Concentration in Economics</h3>
-            <p>University of Puerto Rico, Rio Piedras</p>
-            <p>Expected Graduation: May 2027</p>
-            <p>GPA: 3.5</p>
-            <p>Relevant Coursework: Microeconomics, Macroeconomics, Econometrics, and Economic Development</p>
-
-            <h3>Japanese Formation</h3>
-            <p>September 2025 - Current</p>
-            <p>Learn how to read, write and speak japanese language, including history of the language, culture and country.</p>
-
-            <h3>Bloomberg Finance Fundamental Certificate</h3>
-            <p>January 2026</p>
-            <p>Learn how financial markets work and the characters that compose it.</p>
-
-            <h3>Excel Basics (Mac) Wall Street Prep Certificate</h3>
-            <p>October 2025</p>
-            <p>Learn excel essential tools and formulas for MacOS.</p>
-
-            <h3>Bloomberg Terminal Workshop</h3>
-            <p>September 2025</p>
-            <p>Learn to manage Bloomberg Terminal and how to gather complex information from it.</p>
-
-            <h3>Member of FMA Association</h3>
-            <p>August 2025</p>
-            <p>Engage in different activities related to the field of finance, accounting and economics.</p>
-
-            <h3>Member of Investment Club</h3>
-            <p>August 2025</p>
-            <p>Engage in different activities related to the field of finance, accounting and economics.</p>
-
-            <h3>LFC Forex Trading Formation</h3>
-            <p>August 2025</p>
-            <p>Learn about the forex market, different kind mentalities and strategies that be used to trade, and how to trade safely in this kind of markets.</p>
-
-            <h3>Forex Trading Formation</h3>
-            <p>Neom Traders</p>
-            <p>Completed: April 2025</p>
-            <p>Learned about the forex market, different kind of strategies that be used to trade, and how to trade safely in this kind of markets.</p>
-
-            <h3>Investment Formation</h3>
-            <p>Infusion Investments</p>
-            <p>Completed: October 2022</p>
-            <p>Relevant Coursework: Financial products, Financial markets, Financial Analysis, Investment Strategies, and Portfolio Management</p>
-
-            <h3>High School Diploma</h3>
-            <p>Escuela Bilingüe Padre Rufo</p>
-            <p>Graduated: May 2022</p>
-            <p>GPA: 3.9</p>
-
-            <h3>NANOENVI Summer Camp Certificate</h3>
-            <p>The Center of Innovation, Research, and Education in Environmental Nanotechnology</p>
-            <p>Completed: June 2021</p>
-            <p>Relevant Coursework: Introduction to Nanotechnology, Nanotechnology Applications, and Nanotechnology Ethics</p>
-
-            <h3>Conversatorio: Divulgación de Investigaciones Certificate</h3>
-            <p>EcoExploratorio: Museo de Ciencias de Puerto Rico</p>
-            <p>Completed: June 2021</p>
-            <p>Learned about the different types of research ongoing on the field of science and how to present them to the public.</p>
-        </div>
-    </section>
-
-    <!-- Three buttons section -->
-    <section class="button-section">
-        <div class="button-container">
-            <a href="resume.pdf" class="portfolio-button">Resume</a>
-            <a href="transcript.pdf" class="portfolio-button">Transcript</a>
-            <a href="recommendations.pdf" class="portfolio-button">Recommendations</a>
-        </div>
-    </section>
-
-    <!-- Personal interests section -->
-    <section class="personal-section">
-        <h2>Personal Interests & Description</h2>
-        <p>Hi, I’m Héctor, a dedicated and motivated Finance student with a strong drive for excellence and a genuine curiosity for learning. I love diving into new challenges, whether it’s mastering financial concepts, developing professional skills, or solving real-world problems (sometimes even quicker than I solve puzzles).
-            I’m also approachable and easy-going, the kind of person who enjoys collaborating, helping others, and finding creative solutions. Outside of academics, you can usually find me reading, watching a good series, learning something completely new just for fun, or leveling up in video games (teamwork and strategy don’t stop at the console, after all).
-            I’m passionate about continuous growth, both personal and professional. I try to bring a positive, reliable, and enthusiastic energy to every environment I’m part of.</p>
-    </section>
-
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
 </body>
 </html>
